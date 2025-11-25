@@ -19,7 +19,7 @@ This guide covers creating sounds and music in Wwise 2015.1.9, including volume 
 ## Prerequisites
 
 **Required Software:**
-- Wwise 2015.1.9 (specifically version 2015.1.9.5452)
+- Wwise 2015.1.9 (specifically version 2015.1.9, if you have trouble finding it, reach out to us on the Necropolis Discord)
 - Audio files in supported formats (WAV)
 
 **Recommended Knowledge:**
